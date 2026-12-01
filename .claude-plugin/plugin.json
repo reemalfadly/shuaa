@@ -1,0 +1,11 @@
+{
+  "name": "shuaa",
+  "displayName": "Shuaa · شُعاع",
+  "version": "1.0.0",
+  "description": "Turn any online store into a living 3D checkout lane. Real 3D products ride a belt under a laser, beep, pop a price tag and tumble into the bag while a live receipt prints; products fly to the cart in one tap; the receipt prints and curls on confirm; delivery is tracked on a 3D city map. Builds a self-contained interactive mockup (three.js, no CDN, opens by double-click) with Arabic RTL and English, day and night, a phone layout, and designed no-WebGL and reduced-motion versions, for approval before any production code.",
+  "author": { "name": "eng.reem alfadly" },
+  "homepage": "https://github.com/reemalfadly/shuaa",
+  "repository": "https://github.com/reemalfadly/shuaa",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["e-commerce", "web design", "three.js", "3d", "motion", "mockup", "arabic", "rtl", "checkout", "marketplace"]
+}

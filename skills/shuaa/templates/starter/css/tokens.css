@@ -1,0 +1,110 @@
+/*
+  Shuaa (the scan line) design tokens. Checkout graphite, ONE laser accent, stationery colors for categories only.
+  Colors are hex on purpose: tools/check.py reads them to compute WCAG contrast.
+  :root is night, [data-theme="day"] is day. The hero, the masthead, the cart bar and the scanner stay graphite in both
+  modes (they are the checkout counter); the store floor around them changes.
+  Replace the values, keep the names: every component reads only these tokens. METAPHOR HOOK
+*/
+:root {
+  /* ---- Night (default) ---- */
+  --bg:            #121619;   /* graphite floor, never pure black */
+  --surface:       #1b2125;
+  --surface-2:     #232a2f;
+  --line:          #2f383e;
+  --line-2:        #3d474e;
+  --text:          #eef2f0;
+  --text-muted:    #a3aeaa;
+  --accent:        #2ed5a9;   /* THE accent: the laser. Primary action, the scan line, one word. Nowhere else. */
+  --accent-hi:     #5fe3bf;
+  --accent-ink:    #0f1316;   /* text on the accent */
+  --accent-text:   #4fe0b8;   /* the accent used as text on --bg */
+  --accent-soft:   #173a31;
+  --focus:         #5fe3bf;
+  --danger:        #ff8f84;   /* scan rejected */
+  --card-face:     radial-gradient(80% 70% at 50% 60%, #2a3237, #1d2327);
+
+  /* The counter: always graphite, both modes */
+  --graphite:      #1b2024;
+  --graphite-2:    #262d32;
+  --graphite-3:    #343c42;
+  --on-dark:       #f2f5f3;
+  --on-dark-2:     #aab5b2;
+
+  /* Receipt paper: always light, both modes */
+  --paper:         #fbfcfb;
+  --paper-ink:     #15191c;
+  --paper-muted:   #5c666e;
+  --paper-rule:    #c7cec9;
+
+  /* Stationery colors: category tags, the sticker, the season block. Never on actions. */
+  --pencil:        #ffc83d;
+  --berry:         #e8476f;
+  --sky:           #3d8bff;
+  --grape:         #7a54d8;
+
+  /* 3D map, read by js/scene3d.js (hex only) */
+  --map-sea:       #1f4a52;
+  --map-land:      #333c41;
+  --map-block:     #4a565c;
+  --map-ghost:     #5b6870;
+
+  /* ---- Type ---- */
+  --font-body:    "IBM Plex Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-display: "Zain", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --lh-body: 1.7;
+
+  /* ---- Shape ---- */
+  --r-sm: 12px; --r-md: 18px; --r-lg: 24px; --r-xl: 28px; --r-full: 999px;
+  --r-tag: 18px 18px 18px 60px;  /* the price tag: one clipped corner with a punched hole */
+
+  /* ---- Motion ---- */
+  --dur-instant: 80ms;
+  --dur-fast: 160ms;
+  --dur-base: 220ms;
+  --dur-slow: 420ms;
+  --dur-scan: 520ms;    /* one word revealed by the line */
+  --dur-sweep: 700ms;   /* a card scanned into view */
+  --stagger: 70ms;
+  --e-out:    cubic-bezier(0.16, 1, 0.3, 1);      /* settle */
+  --e-spring: cubic-bezier(0.34, 1.56, 0.64, 1);  /* sticker, stamp, bag, stepper */
+  --e-io:     cubic-bezier(0.65, 0, 0.35, 1);     /* the laser crossing */
+
+  /* Forward direction for horizontal motion: 1 in LTR, -1 in RTL (set by core.js). */
+  --fwd: 1;
+
+  --gutter: clamp(16px, 4vw, 56px);
+  --demo-h: 40px;
+  --mast-h: 68px;
+
+  color-scheme: dark;
+}
+
+/* ---- Day ---- */
+:root[data-theme="day"] {
+  --bg:            #f3f5f2;
+  --surface:       #ffffff;
+  --surface-2:     #e9eeea;
+  --line:          #dfe4e0;
+  --line-2:        #c8d0cb;
+  --text:          #15191c;
+  --text-muted:    #545e66;
+  --accent:        #2ed5a9;
+  --accent-hi:     #5fe3bf;
+  --accent-ink:    #15191c;
+  --accent-text:   #0b7a5e;
+  --accent-soft:   #ddf7ee;
+  --focus:         #0b7a5e;
+  --danger:        #b3261e;
+  --card-face:     radial-gradient(80% 70% at 50% 60%, #ffffff, #e9eeea);
+  --map-sea:       #9fdbe6;
+  --map-land:      #f1f3ee;
+  --map-block:     #ffffff;
+  --map-ghost:     #c7d0cc;
+  color-scheme: light;
+}
+
+/* Reduced motion: no spatial motion, no stagger; state changes stay visible. */
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-base: 120ms; --dur-slow: 120ms; --dur-scan: 1ms; --dur-sweep: 1ms; --stagger: 0ms; --e-spring: var(--e-out); }
+}
+:root.rm { --dur-base: 120ms; --dur-slow: 120ms; --dur-scan: 1ms; --dur-sweep: 1ms; --stagger: 0ms; --e-spring: var(--e-out); }

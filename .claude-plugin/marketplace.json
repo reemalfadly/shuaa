@@ -1,0 +1,14 @@
+{
+  "name": "shuaa",
+  "description": "Shuaa: a Claude Code skill that turns any online store into a living 3D checkout lane.",
+  "owner": {
+    "name": "eng.reem alfadly"
+  },
+  "plugins": [
+    {
+      "name": "shuaa",
+      "source": "./",
+      "description": "Turn any online store into a living 3D checkout lane: a laser scan, products that fly to the cart, a live receipt and 3D delivery tracking."
+    }
+  ]
+}

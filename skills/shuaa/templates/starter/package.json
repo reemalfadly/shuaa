@@ -1,0 +1,4 @@
+{
+  "private": true,
+  "description": "Keeps npm installs (Playwright for tools/record.mjs) inside this mockup folder."
+}

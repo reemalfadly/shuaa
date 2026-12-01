@@ -1,0 +1,36 @@
+Shuaa - Free Use Licence
+
+Copyright (c) 2026 eng.reem alfadly. All rights reserved.
+
+1. Grant. You may install and use Shuaa (the "Software": the plugin, its skill, references, scripts
+   and starter template) free of charge, on your own computers, for your own work and for the work
+   you do for your own clients.
+
+2. Your results are yours. Mockups, pages, code and media that you produce with the Software,
+   including copies or adaptations of the starter template inside a project you deliver, belong to
+   you and may be given to, sold to, or used by your clients in their own products.
+
+3. What you may not do. You may not sell, resell, rent or sublicense the Software or any part of it;
+   repackage it, or a modified version of it, as your own skill, plugin, template pack, course
+   material or similar product; offer the Software itself, or access to it, to other people as a
+   product or a hosted service; or remove or change this licence or the copyright notice. To share
+   it, share the link to its official page or repository.
+
+4. Ownership. The Software is licensed, not sold. The Licensor keeps all rights not expressly
+   granted here.
+
+5. Third-party components. The Software downloads third-party files at the time you use it, from
+   the public npm registry: three.js (MIT licence) and, if you ask for them, fonts from Fontsource
+   packages (usually the SIL Open Font License). They are not part of the Software, stay under their
+   own licences, and their licence files are saved next to them. Playwright is installed by you and
+   is under its own licence.
+
+6. No warranty. The Software is provided "as is", without warranty of any kind. Frame rates,
+   contrast results and other checks describe the run on your device; they are not a guarantee of
+   performance, accessibility compliance, sales or any other outcome.
+
+7. Limit of liability. To the extent the law allows, the Licensor is not liable for any loss arising
+   from the use of the Software.
+
+8. Ending. This licence ends automatically if you break it. You must then stop using the Software
+   and delete all copies. Work you delivered to clients before then stays theirs.
