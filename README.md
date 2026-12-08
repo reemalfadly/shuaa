@@ -10,8 +10,6 @@
 
 <img src="media/still-1.jpg" width="200" alt="بطاقة السعر"> <img src="media/still-2.jpg" width="200" alt="المنتج يطير إلى السلة"> <img src="media/still-3.jpg" width="200" alt="الإيصال يُطبع ويلتفّ">
 
-[▶ الفيديو على الهاتف](media/shuaa-phone.mp4) · [▶ معاينة قصيرة على الحاسوب](media/shuaa-desktop.mp4)
-
 </div>
 
 <div dir="rtl">
