@@ -6,6 +6,10 @@
 
 *A Claude Code skill that turns any online store into a living 3D checkout lane*
 
+**ثبّتها، ثم قل لـ Claude Code: «صمّم لي موقع كاشير لـ…» وهو يتولى الباقي**
+
+*Install it, then tell Claude Code: “Design me a checkout website for…” and it takes it from there*
+
 <img src="media/shuaa-demo.gif" width="320" alt="منتجات ثلاثية الأبعاد تمرّ تحت شعاع ليزر، وتطير إلى السلة، وتوصيل على خريطة حيّة">
 
 <img src="media/still-1.jpg" width="200" alt="بطاقة السعر"> <img src="media/still-2.jpg" width="200" alt="المنتج يطير إلى السلة"> <img src="media/still-3.jpg" width="200" alt="الإيصال يُطبع ويلتفّ">
@@ -25,9 +29,9 @@
 
 الناتج **نموذج تفاعلي للاعتماد** (موك أب) تعرضه على عميلك قبل أي كود إنتاج.
 
-## التثبيت
+## ثلاث خطوات
 
-داخل Claude Code، شغّل الأمر الأول ثم الثاني:
+**١. ثبّتها.** داخل Claude Code، شغّل الأمر الأول ثم الثاني:
 
 </div>
 
@@ -41,33 +45,37 @@
 
 <div dir="rtl">
 
+**٢. اطلب منه موقعك بكلماتك.** لا تحتاج أن تعرف أي أمر. اكتب لـ Claude Code مثل:
+
+</div>
+
+```
+صمّم لي موقع كاشير لمتجر كتب وقرطاسية في الكويت، عربي أولًا
+```
+
+<div dir="rtl">
+
+يفهم Claude أن هذا طلب لـ«شُعاع»، فيستعملها وحده ويتولى الباقي.
+
+**٣. وافق وخذ نموذجك.**
+- يسألك عمّا ينقصه: ما يبيعه المتجر، ولغته، وعملته.
+- يعرض عليك خريطة الحركة لتوافق عليها قبل أن يبني.
+- ثم يبني النموذج ويفحصه، ويسلّمك:
+  - مجلدًا يُفتح بنقرة مزدوجة؛
+  - فيديو للحاسوب وفيديو للهاتف إن أردت؛
+  - لقطات رئيسية؛
+  - تقرير فحص (التباين، والأوزان، وغياب CDN، وتقطيع الحروف العربية).
+
+**أمثلة لطلبات أخرى:** «صمّم لي سوقًا إلكترونيًا لمنتجات الأسرة المنتجة»، «موقع صيدلية بتجربة شراء مبهرة»، «متجر هدايا فيه سلة وتتبع للطلب».
+
+وإن فضّلت: `/shuaa:mockup وصف متجرك`.
+
 ## ماذا تحتاج
 
 - Claude Code
 - Python 3.9 أو أحدث (على ماك ولينكس قد يكون اسمه `python3`)
 - اتصال بالإنترنت مرة واحدة عند أول نموذج، لتنزيل three.js (إصدار مثبّت يُتحقق من بصمته) والخطوط من سجل npm
 - لتسجيل الفيديوهات فقط: Node.js 20 أو أحدث، وPlaywright مع متصفح Chromium (تنزيل لمرة واحدة)، وffmpeg لتحويلها إلى MP4
-
-## الاستعمال
-
-اكتب في Claude Code:
-
-</div>
-
-```
-/shuaa:mockup متجر كتب وقرطاسية في الكويت، عربي أولًا
-```
-
-<div dir="rtl">
-
-أو بكلماتك: «صمّم لي متجرًا بأسلوب شُعاع»، ثم صِف متجرك.
-
-تسألك المهارة عمّا ينقصها: ما يبيعه المتجر، وجمهوره، ولغته، وعملته. ثم تعرض عليك خريطة الحركة لتوافق عليها، ثم تبني النموذج وتفحصه، وتسلّمك:
-
-- مجلدًا يُفتح بنقرة مزدوجة؛
-- فيديو للحاسوب وفيديو للهاتف؛
-- لقطات رئيسية؛
-- تقرير فحص (التباين بمستوى AA، والأوزان، وغياب CDN، وتقطيع الحروف العربية).
 
 ## الخصوصية
 
@@ -85,7 +93,9 @@
 
 **What it does.** Real 3D products ride a checkout belt under a laser, beep, pop a price tag and tumble into the bag while a live receipt prints. One tap flies a product to the cart with a «+1» sticker. On confirm, the receipt prints and curls, and delivery is tracked on a 3D city map. Arabic RTL and English, day and night, desktop and phone, with designed reduced-motion and no-WebGL versions. Opens by double-click, with no server and no CDN. The output is an **interactive mockup for approval**, not production code.
 
-**Install**, in Claude Code, one after the other:
+**Three steps.**
+
+1. **Install it**, in Claude Code, one after the other:
 
 ```
 /plugin marketplace add reemalfadly/shuaa
@@ -95,9 +105,17 @@
 /plugin install shuaa@shuaa
 ```
 
-**You need** Claude Code, Python 3.9+ (`python3` on macOS and Linux), and internet once for the first mockup (a pinned, sha512-verified three.js and fonts from the npm registry). For recording only: Node.js 20+, Playwright with Chromium (a one-time download) and ffmpeg for MP4.
+2. **Ask for your site in plain words.** No command to learn. Tell Claude Code, for example:
 
-**Use it**: `/shuaa:mockup a books and stationery store, Arabic first`, or just ask for "a store in the Shuaa style" and describe it. It asks what is missing, shows the motion map for your go-ahead, builds and checks the mockup, then delivers the folder, desktop and phone videos, key stills and a check report.
+```
+Design me a checkout website for a books and stationery store in Kuwait, Arabic first
+```
+
+Claude recognises the request, uses Shuaa by itself and takes it from there.
+
+3. **Approve and get your mockup.** It asks what is missing (what the store sells, its language, its currency), shows you the motion map for your go-ahead, builds and checks the mockup, then delivers the folder (opens by double-click), desktop and phone videos if you want them, key stills and a check report. Prefer a command? `/shuaa:mockup <your store>`.
+
+**You need** Claude Code, Python 3.9+ (`python3` on macOS and Linux), and internet once for the first mockup (a pinned, sha512-verified three.js and fonts from the npm registry). For recording only: Node.js 20+, Playwright with Chromium (a one-time download) and ffmpeg for MP4.
 
 **Privacy**: the plugin uploads no files and the mockup runs on your computer; your conversation goes through Claude as usual.
 
